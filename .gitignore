@@ -18,6 +18,7 @@ buildNumber.properties
 *.ctxt
 .mtj.tmp/
 *.jar
+!core-4.4.7.jar
 *.war
 *.nar
 *.ear
